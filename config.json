@@ -1,0 +1,26 @@
+{
+    "credentials": {
+        "access_token": "YOUR_ACCESS_TOKEN",
+        "mobile_number": "+91XXXXXXXXXX",
+        "ucc": "YOUR_CLIENT_CODE",
+        "mpin": "YOUR_MPIN"
+    },
+    "notification": {
+        "email_enabled": true,
+        "email_smtp": "smtp.gmail.com",
+        "email_port": 587,
+        "email_user": "your_email@gmail.com",
+        "email_password": "your_app_password",
+        "notification_email": "your_notification_email@gmail.com"
+    },
+    "trading": {
+        "profit_threshold": 10.0,
+        "loss_threshold": -5.0,
+        "price_change_threshold": 5.0
+    },
+    "alerts": {
+        "high_threshold_percent": 5.0,
+        "low_threshold_percent": 5.0,
+        "volume_spike_threshold": 50.0
+    }
+}
